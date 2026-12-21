@@ -45,3 +45,5 @@ This project is licensed under the [Apache License, Version 2.0](http://www.apac
      */
 
 Some pictograms used in this app are the property of [Tanita](http://www.tanita.eu)
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
